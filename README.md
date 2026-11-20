@@ -32,3 +32,7 @@ Une page vitrine avec toutes les statistiques de Lionel Messi, pour les fans de 
 | s7 | e2-6 · Critique des designs | [Guners/design/critique.md](Guners/design/critique.md) |
 | s8 | e2-7 · Tests utilisateurs & accessibilité | [tests-utilisateurs.md](Guners/design/tests-utilisateurs.md), [observation.md](Guners/design/observation.md) |
 | s9 | Site final Guners | [Guners/site/](Guners/site) (`index.html`, `style.css`, `script.js`) |
+| s10 | e3-2 · Ma base JSON | [S10 EX/e3-2-ma-base-json/data.json](S10%20EX/e3-2-ma-base-json/data.json) (30 fiches) |
+| s10 | e3-3 · Fetch & affichage | [S10 EX/e3-3-fetch-affichage/](S10%20EX/e3-3-fetch-affichage) (`index.html`, `js/app.js`, 4 états) |
+| s10 | S10-AV1 · JSON Schema | [S10 EX/s10-av1-validation-schema-json/](S10%20EX/s10-av1-validation-schema-json) (`data/schema.json` + doc) |
+| s10 | S10-AV2 · Données imbriquées | [S10 EX/s10-av2-donnees-imbriquees-geo-horaires/](S10%20EX/s10-av2-donnees-imbriquees-geo-horaires) (`data/data-avance.json`) |

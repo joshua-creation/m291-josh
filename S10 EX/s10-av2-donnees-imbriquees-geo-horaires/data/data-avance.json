@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "titre": "Les Bains des Pâquis",
+    "commune": "Genève",
+    "prixMoyen": 2.00,
+    "estOuvert": true,
+    "tags": ["baignade", "terrasse", "populaire"],
+    "coordonnees": { "lat": 46.2104, "lng": 6.1558 },
+    "horaires": {
+      "lundi":    [{ "ouverture": "08:00", "fermeture": "21:30" }],
+      "mardi":    [{ "ouverture": "08:00", "fermeture": "21:30" }],
+      "mercredi": [{ "ouverture": "08:00", "fermeture": "21:30" }],
+      "jeudi":    [{ "ouverture": "08:00", "fermeture": "21:30" }],
+      "vendredi": [{ "ouverture": "08:00", "fermeture": "21:30" }],
+      "samedi":   [{ "ouverture": "08:00", "fermeture": "21:30" }],
+      "dimanche": [{ "ouverture": "08:00", "fermeture": "21:30" }]
+    }
+  },
+  {
+    "id": 2,
+    "titre": "Médiathèque du Flon",
+    "commune": "Lausanne",
+    "prixMoyen": 0.00,
+    "estOuvert": true,
+    "tags": ["calme", "wifi", "etudes"],
+    "coordonnees": { "lat": 46.5210, "lng": 6.6300 },
+    "horaires": {
+      "lundi":    [],
+      "mardi":    [{ "ouverture": "10:00", "fermeture": "19:00" }],
+      "mercredi": [{ "ouverture": "10:00", "fermeture": "19:00" }],
+      "jeudi":    [{ "ouverture": "10:00", "fermeture": "19:00" }],
+      "vendredi": [{ "ouverture": "10:00", "fermeture": "19:00" }],
+      "samedi":   [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "dimanche": []
+    }
+  },
+  {
+    "id": 3,
+    "titre": "Château de Grandson",
+    "commune": "Grandson",
+    "prixMoyen": 12.00,
+    "estOuvert": false,
+    "tags": ["histoire", "famille", "lac"],
+    "coordonnees": { "lat": 46.8090, "lng": 6.6460 },
+    "horaires": {
+      "lundi":    [],
+      "mardi":    [],
+      "mercredi": [],
+      "jeudi":    [],
+      "vendredi": [],
+      "samedi":   [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "dimanche": [{ "ouverture": "10:00", "fermeture": "17:00" }]
+    }
+  },
+  {
+    "id": 4,
+    "titre": "Café des Artisans",
+    "commune": "Vevey",
+    "prixMoyen": 18.50,
+    "estOuvert": true,
+    "tags": ["terroir", "terrasse", "convivial"],
+    "coordonnees": { "lat": 46.4610, "lng": 6.8430 },
+    "horaires": {
+      "lundi":    [],
+      "mardi":    [{ "ouverture": "11:30", "fermeture": "14:00" }, { "ouverture": "18:00", "fermeture": "23:00" }],
+      "mercredi": [{ "ouverture": "11:30", "fermeture": "14:00" }, { "ouverture": "18:00", "fermeture": "23:00" }],
+      "jeudi":    [{ "ouverture": "11:30", "fermeture": "14:00" }, { "ouverture": "18:00", "fermeture": "23:00" }],
+      "vendredi": [{ "ouverture": "11:30", "fermeture": "14:00" }, { "ouverture": "18:00", "fermeture": "23:30" }],
+      "samedi":   [{ "ouverture": "18:00", "fermeture": "23:30" }],
+      "dimanche": []
+    }
+  },
+  {
+    "id": 5,
+    "titre": "Musée International d'Horlogerie",
+    "commune": "La Chaux-de-Fonds",
+    "prixMoyen": 15.00,
+    "estOuvert": true,
+    "tags": ["culture", "patrimoine", "technique"],
+    "coordonnees": { "lat": 47.1027, "lng": 6.8296 },
+    "horaires": {
+      "lundi":    [],
+      "mardi":    [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "mercredi": [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "jeudi":    [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "vendredi": [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "samedi":   [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "dimanche": [{ "ouverture": "10:00", "fermeture": "17:00" }]
+    }
+  },
+  {
+    "id": 7,
+    "titre": "Château de Chillon",
+    "commune": "Veytaux",
+    "prixMoyen": 13.50,
+    "estOuvert": true,
+    "tags": ["histoire", "lac", "patrimoine"],
+    "coordonnees": { "lat": 46.4142, "lng": 6.9275 },
+    "horaires": {
+      "lundi":    [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "mardi":    [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "mercredi": [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "jeudi":    [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "vendredi": [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "samedi":   [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "dimanche": [{ "ouverture": "10:00", "fermeture": "17:00" }]
+    }
+  },
+  {
+    "id": 8,
+    "titre": "Musée Olympique",
+    "commune": "Lausanne",
+    "prixMoyen": 20.00,
+    "estOuvert": true,
+    "tags": ["sport", "culture", "famille"],
+    "coordonnees": { "lat": 46.5086, "lng": 6.6342 },
+    "horaires": {
+      "lundi":    [],
+      "mardi":    [{ "ouverture": "10:00", "fermeture": "18:00" }],
+      "mercredi": [{ "ouverture": "10:00", "fermeture": "18:00" }],
+      "jeudi":    [{ "ouverture": "10:00", "fermeture": "18:00" }],
+      "vendredi": [{ "ouverture": "10:00", "fermeture": "18:00" }],
+      "samedi":   [{ "ouverture": "10:00", "fermeture": "18:00" }],
+      "dimanche": [{ "ouverture": "10:00", "fermeture": "18:00" }]
+    }
+  },
+  {
+    "id": 13,
+    "titre": "Maison Cailler",
+    "commune": "Broc",
+    "prixMoyen": 19.00,
+    "estOuvert": true,
+    "tags": ["chocolat", "degustation", "famille"],
+    "coordonnees": { "lat": 46.6055, "lng": 7.0960 },
+    "horaires": {
+      "lundi":    [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "mardi":    [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "mercredi": [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "jeudi":    [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "vendredi": [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "samedi":   [{ "ouverture": "10:00", "fermeture": "17:00" }],
+      "dimanche": [{ "ouverture": "10:00", "fermeture": "17:00" }]
+    }
+  }
+]
