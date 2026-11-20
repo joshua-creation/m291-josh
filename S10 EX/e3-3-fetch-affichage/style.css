@@ -1,0 +1,66 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f5f5f0;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+header, main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h1 { margin: 0 0 0.25rem; }
+
+.cartes-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.carte {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.carte h3 { margin: 0 0 0.25rem; }
+.commune { margin: 0; color: #555; font-weight: 600; }
+.description { flex: 1; }
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prix { font-weight: 700; }
+
+.badge {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.badge.ouvert { background: #d9f2df; color: #145a2a; }
+.badge.ferme  { background: #f8dcdc; color: #7a1a1a; }
+
+/* Les 3 messages d'état prennent toute la largeur de la grille */
+.etat-chargement,
+.etat-vide,
+.etat-erreur {
+  grid-column: 1 / -1;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 0;
+}
+.etat-chargement { background: #e8eef8; color: #1d3c6e; }
+.etat-vide       { background: #fff6d6; color: #6b5200; }
+.etat-erreur     { background: #f8dcdc; color: #7a1a1a; font-weight: 600; }
