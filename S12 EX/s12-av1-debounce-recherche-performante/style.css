@@ -1,0 +1,160 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f5f5f0;
+  color: #1a1a1a;
+  line-height: 1.5;
+}
+
+header, main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+h1 { margin: 0 0 0.25rem; }
+
+/* ---------- Recherche + filtres ---------- */
+.outils { margin-bottom: 1rem; }
+
+.outils label,
+.formulaire label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+input[type="search"],
+input[type="text"],
+textarea {
+  width: 100%;
+  max-width: 480px;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  border: 2px solid #999;
+  border-radius: 8px;
+  background: #fff;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid #0369a1;
+  outline-offset: 2px;
+}
+
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.filtre {
+  min-height: 44px;
+  padding: 0.4rem 1rem;
+  font: inherit;
+  border: 2px solid #0f172a;
+  border-radius: 999px;
+  background: #fff;
+  color: #0f172a;
+  cursor: pointer;
+}
+.filtre.actif {
+  background: #0f172a;
+  color: #fff;
+}
+
+.compteur { margin: 0; color: #555; }
+
+/* ---------- Cartes ---------- */
+.cartes-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.carte {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.carte h3 { margin: 0 0 0.25rem; }
+.commune { margin: 0; color: #555; font-weight: 600; }
+.description { flex: 1; }
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.prix { font-weight: 700; }
+
+.badge {
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.badge.ouvert { background: #d9f2df; color: #145a2a; }
+.badge.ferme  { background: #f8dcdc; color: #7a1a1a; }
+
+/* ---------- États ---------- */
+.etat-chargement,
+.etat-vide,
+.etat-erreur {
+  grid-column: 1 / -1;
+  padding: 1rem;
+  border-radius: 8px;
+  margin: 0;
+}
+.etat-chargement { background: #e8eef8; color: #1d3c6e; }
+.etat-vide       { background: #fff6d6; color: #6b5200; }
+.etat-erreur     { background: #f8dcdc; color: #7a1a1a; font-weight: 600; }
+
+/* ---------- Formulaire ---------- */
+.formulaire {
+  margin-top: 2.5rem;
+  padding: 1.25rem;
+  max-width: 560px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+}
+.formulaire h2 { margin-top: 0; }
+.formulaire input,
+.formulaire textarea { margin-bottom: 1rem; }
+
+.formulaire button {
+  min-height: 44px;
+  padding: 0.6rem 1.4rem;
+  font: inherit;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background: #0369a1;
+  color: #fff;
+  cursor: pointer;
+}
+
+.confirmation {
+  margin: 1rem 0 0;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: #d9f2df;
+  color: #145a2a;
+  font-weight: 600;
+}
+
+/* S12-AV1 : compteur frappes / filtrages */
+.mesure {
+  margin: 0.25rem 0 0;
+  font-size: 0.9rem;
+  color: #555;
+}

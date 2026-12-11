@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "titre": "Les Bains des Pâquis",
+    "commune": "Genève",
+    "description": "Lieu de vie et de baignade incontournable face au jet d'eau.",
+    "prixMoyen": 2.00,
+    "estOuvert": true,
+    "tags": ["baignade", "terrasse", "populaire"],
+    "image": "images/paquis.jpg"
+  },
+  {
+    "id": 2,
+    "titre": "Médiathèque du Flon",
+    "commune": "Lausanne",
+    "description": "Espace de travail silencieux et ressources numériques au cœur du quartier.",
+    "prixMoyen": 0.00,
+    "estOuvert": true,
+    "tags": ["calme", "wifi", "etudes"],
+    "image": "images/flon.jpg"
+  },
+  {
+    "id": 3,
+    "titre": "Château de Grandson",
+    "commune": "Grandson",
+    "description": "Forteresse médiévale au bord du lac avec parcours interactif et armurerie.",
+    "prixMoyen": 12.00,
+    "estOuvert": false,
+    "tags": ["histoire", "famille", "lac"],
+    "image": "images/grandson.jpg"
+  },
+  {
+    "id": 4,
+    "titre": "Café des Artisans",
+    "commune": "Vevey",
+    "description": "Bistrot convivial proposant des produits du terroir et petite terrasse ombragée.",
+    "prixMoyen": 18.50,
+    "estOuvert": true,
+    "tags": ["terroir", "terrasse", "convivial"],
+    "image": "images/artisans.jpg"
+  },
+  {
+    "id": 5,
+    "titre": "Musée International d'Horlogerie",
+    "commune": "La Chaux-de-Fonds",
+    "description": "Voyage fascinant au cœur de la mesure du temps et des trésors de l'horlogerie suisse.",
+    "prixMoyen": 15.00,
+    "estOuvert": true,
+    "tags": ["culture", "patrimoine", "technique"],
+    "image": "images/mih.jpg"
+  },
+  {
+    "id": 6,
+    "titre": "Lavaux Vinorama",
+    "commune": "Rivaz",
+    "description": "Caveau moderne au pied des vignes en terrasses pour découvrir les vins de Lavaux.",
+    "prixMoyen": 10.00,
+    "estOuvert": true,
+    "tags": ["vin", "degustation", "panorama"],
+    "image": "images/vinorama.jpg"
+  },
+  {
+    "id": 7,
+    "titre": "Château de Chillon",
+    "commune": "Veytaux",
+    "description": "Château sur un rocher du Léman, avec ses souterrains, sa chapelle et ses salles d'apparat.",
+    "prixMoyen": 13.50,
+    "estOuvert": true,
+    "tags": ["histoire", "lac", "patrimoine"],
+    "image": "images/chillon.jpg"
+  },
+  {
+    "id": 8,
+    "titre": "Musée Olympique",
+    "commune": "Lausanne",
+    "description": "Musée interactif sur l'histoire des Jeux, entouré d'un parc au bord du lac à Ouchy.",
+    "prixMoyen": 20.00,
+    "estOuvert": true,
+    "tags": ["sport", "culture", "famille"],
+    "image": "images/olympique.jpg"
+  },
+  {
+    "id": 9,
+    "titre": "Fondation de l'Hermitage",
+    "commune": "Lausanne",
+    "description": "Maison de maître et son parc accueillant des expositions de peinture de renom.",
+    "prixMoyen": 22.00,
+    "estOuvert": false,
+    "tags": ["art", "exposition", "parc"],
+    "image": "images/hermitage.jpg"
+  },
+  {
+    "id": 10,
+    "titre": "Plage de Vidy",
+    "commune": "Lausanne",
+    "description": "Grande pelouse et plage de galets pour se baigner ou pique-niquer au bord du Léman.",
+    "prixMoyen": 0.00,
+    "estOuvert": true,
+    "tags": ["baignade", "pique-nique", "lac"],
+    "image": "images/vidy.jpg"
+  },
+  {
+    "id": 11,
+    "titre": "Conservatoire et Jardin botaniques",
+    "commune": "Genève",
+    "description": "Jardin gratuit avec serres tropicales, rocailles alpines et petit parc animalier.",
+    "prixMoyen": 0.00,
+    "estOuvert": true,
+    "tags": ["nature", "calme", "famille"],
+    "image": "images/jardin-botanique.jpg"
+  },
+  {
+    "id": 12,
+    "titre": "Patek Philippe Museum",
+    "commune": "Genève",
+    "description": "Collection de montres et d'automates retraçant cinq siècles d'horlogerie genevoise.",
+    "prixMoyen": 10.00,
+    "estOuvert": true,
+    "tags": ["horlogerie", "patrimoine", "luxe"],
+    "image": "images/patek.jpg"
+  },
+  {
+    "id": 13,
+    "titre": "Maison Cailler",
+    "commune": "Broc",
+    "description": "Visite gourmande de la fabrique de chocolat avec dégustation à la fin du parcours.",
+    "prixMoyen": 19.00,
+    "estOuvert": true,
+    "tags": ["chocolat", "degustation", "famille"],
+    "image": "images/cailler.jpg"
+  },
+  {
+    "id": 14,
+    "titre": "La Maison du Gruyère",
+    "commune": "Pringy",
+    "description": "Fromagerie de démonstration où l'on voit fabriquer le Gruyère AOP plusieurs fois par jour.",
+    "prixMoyen": 7.00,
+    "estOuvert": true,
+    "tags": ["terroir", "fromage", "degustation"],
+    "image": "images/maison-gruyere.jpg"
+  },
+  {
+    "id": 15,
+    "titre": "Château de Gruyères",
+    "commune": "Gruyères",
+    "description": "Château perché sur la cité médiévale, avec jardins à la française et vue sur les Préalpes.",
+    "prixMoyen": 13.00,
+    "estOuvert": true,
+    "tags": ["histoire", "panorama", "patrimoine"],
+    "image": "images/chateau-gruyeres.jpg"
+  },
+  {
+    "id": 16,
+    "titre": "Papiliorama",
+    "commune": "Chiètres",
+    "description": "Dômes tropicaux remplis de papillons, d'oiseaux et d'animaux nocturnes.",
+    "prixMoyen": 22.00,
+    "estOuvert": true,
+    "tags": ["nature", "tropical", "famille"],
+    "image": "images/papiliorama.jpg"
+  },
+  {
+    "id": 17,
+    "titre": "Creux du Van",
+    "commune": "Noiraigue",
+    "description": "Cirque rocheux spectaculaire du Jura, accessible par une randonnée balisée.",
+    "prixMoyen": 0.00,
+    "estOuvert": true,
+    "tags": ["randonnee", "nature", "panorama"],
+    "image": "images/creux-du-van.jpg"
+  },
+  {
+    "id": 18,
+    "titre": "Laténium",
+    "commune": "Hauterive",
+    "description": "Parc et musée d'archéologie au bord du lac de Neuchâtel, de la préhistoire aux Celtes.",
+    "prixMoyen": 9.00,
+    "estOuvert": true,
+    "tags": ["archeologie", "musee", "lac"],
+    "image": "images/latenium.jpg"
+  },
+  {
+    "id": 19,
+    "titre": "Mines d'asphalte de la Presta",
+    "commune": "Travers",
+    "description": "Visite guidée des galeries souterraines et jambon cuit dans l'asphalte au restaurant.",
+    "prixMoyen": 20.00,
+    "estOuvert": true,
+    "tags": ["souterrain", "histoire", "visite"],
+    "image": "images/presta.jpg"
+  },
+  {
+    "id": 20,
+    "titre": "Saut du Doubs",
+    "commune": "Les Brenets",
+    "description": "Chute d'eau de 27 mètres atteignable à pied ou en bateau depuis le lac des Brenets.",
+    "prixMoyen": 0.00,
+    "estOuvert": true,
+    "tags": ["nature", "cascade", "bateau"],
+    "image": "images/saut-du-doubs.jpg"
+  },
+  {
+    "id": 21,
+    "titre": "Plage du Sentier",
+    "commune": "Le Chenit",
+    "description": "Petite plage familiale au bord du lac de Joux, fréquentée en été.",
+    "prixMoyen": 0.00,
+    "estOuvert": false,
+    "tags": ["baignade", "lac", "famille"],
+    "image": "images/lac-de-joux.jpg"
+  },
+  {
+    "id": 22,
+    "titre": "Signal de Bougy",
+    "commune": "Bougy-Villars",
+    "description": "Grand parc avec places de jeux, mini-golf et vue sur le Léman et les Alpes.",
+    "prixMoyen": 0.00,
+    "estOuvert": true,
+    "tags": ["parc", "famille", "panorama"],
+    "image": "images/bougy.jpg"
+  },
+  {
+    "id": 23,
+    "titre": "Aquatis",
+    "commune": "Lausanne",
+    "description": "Aquarium-vivarium d'eau douce présentant les poissons et reptiles des cinq continents.",
+    "prixMoyen": 29.00,
+    "estOuvert": true,
+    "tags": ["aquarium", "nature", "famille"],
+    "image": "images/aquatis.jpg"
+  },
+  {
+    "id": 24,
+    "titre": "Château de Morges",
+    "commune": "Morges",
+    "description": "Château savoyard abritant le musée militaire vaudois et une collection de figurines.",
+    "prixMoyen": 10.00,
+    "estOuvert": true,
+    "tags": ["histoire", "militaire", "lac"],
+    "image": "images/morges.jpg"
+  },
+  {
+    "id": 25,
+    "titre": "Grottes de Vallorbe",
+    "commune": "Vallorbe",
+    "description": "Grottes aux sources de l'Orbe avec rivière souterraine et trésor de minéraux.",
+    "prixMoyen": 18.00,
+    "estOuvert": false,
+    "tags": ["grotte", "nature", "famille"],
+    "image": "images/vallorbe.jpg"
+  },
+  {
+    "id": 26,
+    "titre": "Chaplin's World",
+    "commune": "Corsier-sur-Vevey",
+    "description": "Manoir et studio consacrés à la vie et aux films de Charlie Chaplin.",
+    "prixMoyen": 30.00,
+    "estOuvert": true,
+    "tags": ["cinema", "musee", "famille"],
+    "image": "images/chaplin.jpg"
+  },
+  {
+    "id": 27,
+    "titre": "Alimentarium",
+    "commune": "Vevey",
+    "description": "Musée de l'alimentation reconnaissable à sa fourchette géante plantée dans le lac.",
+    "prixMoyen": 15.00,
+    "estOuvert": true,
+    "tags": ["alimentation", "musee", "famille"],
+    "image": "images/alimentarium.jpg"
+  },
+  {
+    "id": 28,
+    "titre": "Fondation Pierre Gianadda",
+    "commune": "Martigny",
+    "description": "Expositions d'art, musée gallo-romain et parc de sculptures en plein air.",
+    "prixMoyen": 20.00,
+    "estOuvert": true,
+    "tags": ["art", "exposition", "jardin"],
+    "image": "images/gianadda.jpg"
+  },
+  {
+    "id": 29,
+    "titre": "Barryland",
+    "commune": "Martigny",
+    "description": "Musée et chenil dédiés aux célèbres chiens du Grand-Saint-Bernard.",
+    "prixMoyen": 14.00,
+    "estOuvert": true,
+    "tags": ["animaux", "famille", "patrimoine"],
+    "image": "images/barryland.jpg"
+  },
+  {
+    "id": 30,
+    "titre": "Bains de Lavey",
+    "commune": "Lavey-Morcles",
+    "description": "Bains thermaux à l'eau la plus chaude de Suisse, avec bassins extérieurs et saunas.",
+    "prixMoyen": 34.00,
+    "estOuvert": true,
+    "tags": ["thermes", "detente", "bien-etre"],
+    "image": "images/lavey.jpg"
+  }
+]
