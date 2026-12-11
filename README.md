@@ -36,3 +36,6 @@ Une page vitrine avec toutes les statistiques de Lionel Messi, pour les fans de 
 | s10 | e3-3 · Fetch & affichage | [S10 EX/e3-3-fetch-affichage/](S10%20EX/e3-3-fetch-affichage) (`index.html`, `js/app.js`, 4 états) |
 | s10 | S10-AV1 · JSON Schema | [S10 EX/s10-av1-validation-schema-json/](S10%20EX/s10-av1-validation-schema-json) (`data/schema.json` + doc) |
 | s10 | S10-AV2 · Données imbriquées | [S10 EX/s10-av2-donnees-imbriquees-geo-horaires/](S10%20EX/s10-av2-donnees-imbriquees-geo-horaires) (`data/data-avance.json`) |
+| s12 | e3-4 · Recherche & formulaire | [S12 EX/e3-4-recherche-formulaire/](S12%20EX/e3-4-recherche-formulaire) (recherche en direct, filtres, `preventDefault`) |
+| s12 | S12-AV1 · Debounce | [S12 EX/s12-av1-debounce-recherche-performante/](S12%20EX/s12-av1-debounce-recherche-performante) (`debounce.js`) |
+| s14 | e3-5 · Micro-interactions | [S14 EX/e3-5-micro-interactions/](S14%20EX/e3-5-micro-interactions) (hover, fondu, feedback, skeleton, `prefers-reduced-motion`) |

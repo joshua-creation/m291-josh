@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e3-5 · Micro-interactions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Lieux de Suisse romande</h1>
+    <p>Tapez un mot : les cartes se filtrent à chaque lettre.</p>
+  </header>
+
+  <main>
+    <div class="outils">
+      <label for="recherche">Rechercher un lieu</label>
+      <input type="search" id="recherche" placeholder="Ex: Lausanne, terrasse…" autocomplete="off">
+
+      <div class="filtres" role="group" aria-label="Filtrer par thème">
+        <button type="button" class="filtre actif" data-tag="tout" aria-pressed="true">Tout</button>
+        <button type="button" class="filtre" data-tag="lac" aria-pressed="false">Lac</button>
+        <button type="button" class="filtre" data-tag="famille" aria-pressed="false">Famille</button>
+        <button type="button" class="filtre" data-tag="terrasse" aria-pressed="false">Terrasse</button>
+        <button type="button" class="filtre" data-tag="gratuit" aria-pressed="false">Gratuit</button>
+      </div>
+
+      <p id="compteur" class="compteur" aria-live="polite"></p>
+    </div>
+
+    <section id="liste-cartes" class="cartes-grille">
+      <!-- Les cartes sont injectées ici par app.js -->
+    </section>
+
+    <form id="form-contact" class="formulaire">
+      <h2>Proposer un lieu</h2>
+
+      <label for="champ-nom">Votre nom</label>
+      <input id="champ-nom" type="text" required>
+
+      <label for="champ-message">Votre message</label>
+      <textarea id="champ-message" rows="4" required></textarea>
+
+      <button type="submit">Envoyer</button>
+      <p id="confirmation" class="confirmation" hidden>✅ Merci, votre message a bien été enregistré.</p>
+    </form>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
